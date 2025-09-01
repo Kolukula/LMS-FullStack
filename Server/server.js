@@ -11,7 +11,7 @@ import connectCloudinary from './configs/cloudinary.js'
 const app = express()
 
 //Connect to db
-await connectDB()
+await connectDB() 
 await connectCloudinary()  
 
 //middlewares
